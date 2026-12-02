@@ -113,7 +113,7 @@ Provide 5-15 issues sorted by severity (critical first). Be specific and actiona
 Extract top 10 keywords by frequency from the page content.`;
 
 const response = await ai.models.generateContent({
-   model: 'gemma-4-31b-it',
+   model: "gemini-3.5-flash-lite",
    contents: [{role: "user", parts: [{text: prompt}]}],
    config: {
     responseMimeType: "application/json",
